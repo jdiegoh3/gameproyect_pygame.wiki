@@ -1,4 +1,6 @@
+
 # Plantilla del documento de dieseño.
+
 Se pretende hacer una descripción de las características que contendrá el juego, como parte del desarrollo (planeación) de dicho software.
 
 
@@ -7,13 +9,17 @@ Se pretende hacer una descripción de las características que contendrá el jue
 
 ### Título : 
 
-### Estudio/Diseñadores : Carolina Jiménez Gómez, Juan Diego Hoyos
+### Estudio/Diseñadores : 
+
+Carolina Jiménez Gómez, Juan Diego Hoyos
 
 ### Género : 
 
 ### Plataforma : Computadora personal.
 
-### Versión : 2.0 (actualización de: https://github.com/jdiegoh3/zombiesgame_pygame2d
+### Versión : 
+
+2.0 (actualización de: https://github.com/jdiegoh3/zombiesgame_pygame2d
 
 ### Sinopsis de jugabilidad y contenido : 
 
