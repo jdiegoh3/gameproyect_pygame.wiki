@@ -90,3 +90,74 @@ Se lleva un control de las diferentes versiones del juego con git y github. Cada
 
 
 ## Personajes
+
+### Nombre del personaje : 
+
+### Descripción : 
+
+### Imagen : 
+
+### Concepto : 
+
+### Encuentro : 
+
+### Habilidades : 
+
+### Armas : 
+
+### Items : 
+
+### Personaje No-Jugable : 
+
+
+## Enemigos
+
+### Nombre : 
+
+### Descripción : 
+
+### Encuentro : 
+
+### Imágen : 
+
+### Habilidades : 
+
+### Armas : 
+
+### Items : 
+
+
+## Habilidades
+
+
+## Armas
+
+
+## Items
+
+
+## Guión
+
+
+## Logros
+
+
+## Códigos secretos
+
+
+## Música y sonidos
+
+
+## Imágenes de concepto
+
+
+## Miembros del equipo
+
+
+## Detalles de producción
+
+### Fecha de inicio : 
+
+### Fecha de terminación : 
+
+### Presupuesto : 
