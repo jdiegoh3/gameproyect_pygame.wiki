@@ -9,6 +9,8 @@ Se pretende hacer una descripción de las características que contendrá el jue
 
 ### Título : 
 
+Place of dead.
+
 ### Estudio/Diseñadores : 
 
 Carolina Jiménez Gómez, Juan Diego Hoyos
