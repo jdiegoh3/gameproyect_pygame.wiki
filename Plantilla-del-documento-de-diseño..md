@@ -29,11 +29,14 @@ v2.0, este juego es una actualización de [**zombies_pygame**](https://github.co
 
 ### Sinopsis de jugabilidad y contenido : 
 
-**Place of dead** es un juego de plataforma, aventura y disparos, donde el objetivo es atravesar un mundo con diferentes obstáculos, zombies que disparan y persiguen al jugador principal.
+** Place of dead ** es un juego de plataforma, aventura y disparos, donde el objetivo es atravesar un mundo con diferentes obstáculos, zombies que disparan y persiguen al jugador principal.
 A medida que se avanza en el juego, aparecen diferentes modificadores, como objetos que el jugador pueda adquirir para incrementar la velocidad, detener el tiempo, incrementar la vida, aumento de puntaje y escudo protector.
-El objetivo es **NI PUTA IDEA** para esto, se debe atravesar por todo el nivel sin morir, matando o esquivando los diferentes tipos de zombies. 
+El objetivo es acabar con el BOSS, para esto, se debe atravesar por todo el nivel sin morir, matando o esquivando los diferentes tipos de zombies. 
 
-**-----Aquí hay que escribir la historia del juego------**
+** Historia del juego: **
+Los zombies han consolidado un imperio, en el que los humanos no pueden existir, por esta razón, **----Nombre del jugador-----* ha decidido luchar por la humanidad, pero la única forma de que se derroque este imperio es acabar con *-----Nombre del BOSS-------* que es el lider de esta ideología. Sin embargo, *---Nombre del jugador---* sabe que los humanos y los zombies pueden coexistir, regidos por ciertas normas para tener una buena comunidad. 
+Existen zombies que no siguen la ideología de *----Nombre del BOSS----*, y estos zombies no atacan a *-----Nombre del jugadoe----*, por lo contrario, lo ayudan en su trayecto para llegar al BOSS.
+¿Podrás ayudar a *----Nombre del jugador----* a crear un mundo donde puedan vivir en paz ambas criaturas? 
 
 ### Categoría : 
 
@@ -114,26 +117,26 @@ Los estados del juego son:
 
 Se describen las diferentes pantallas a continuación
 
-    1. **Pantalla de inicio:** 
+    1. ** Pantalla de inicio: ** 
           En esta pantalla se dispone de las configuraciones básicas del juego, se puede elegir los botones para  el juego. 
           Se cuenta con un tutorial de cómo jugar, donde se describe los objetivos del juego. 
           Existe un botón "Jugar", que envía al jugador directo al campo de juego.
           Existe un botón "Salir", que termina la ejecución del proceso y cierra todas las ventanas.
 
-    2. **Pantalla de pausa:**
+    2. ** Pantalla de pausa: **
         Esta pantalla se ejecuta en cualquier momento en el que se está jugando, está configurado con la tecla "Enter".
         Cuando se acceda a esta pantalla, el jugador podrá cambiar la configuración de teclas con las que está jugando, volver al menú principal, o continuar.
 
-    3. **Historia del juego:**
+    3. ** Historia del juego: **
         En este estado, se muestra una pequeña historia del juego, para que el jugador comprenda mejor cuál es su objetivo y el por qué.
 
-    4. **Juego:**
+    4. ** Juego: **
         Donde el jugador puede jugar.
 
-    5. **Gameover:**
+    5. ** Gameover: **
         Esta pantalla se activa si el jugador pierde toda su vida.
 
-    6. **Winner:**
+    6. ** Winner: **
         Esta pantalla se activa si el jugador cumple con los objetivos del juego.
 
 ## Interfaces
@@ -158,53 +161,108 @@ Estas interfaces sirven de intermediarios para la interacción con los usuarios.
 
 ### Imágen : 
 
-** Menú principal y Menú de pausa: 
+* Menú principal y Menú de pausa: 
    Puede tener una imagen de este estilo:
    ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
 
-** Juego:
+* Juego:
 
   La pantalla del juego puede ser de esta forma:
 
-  ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
+  ![Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
+
   
-** Pantalla de Gameover:
+* Pantalla de Gameover:
 
    Puede tener el siguiente estilo:
 
-   ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
+   ![Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
 
-** Pantalla de Winner:
+
+* Pantalla de Winner:
 
    Puede tener el siguiente estilo:
 
-   ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+   ![Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+
 
 ## Niveles
 
+Esta versión del juego contiene un solo nivel con dos subniveles, donde, el primer subnivel consiste en esquivar y matar todos los enemigos y obstáculos que se presenten; el segundo subnivel consiste en un encuentro a muerte con el Boss del juego, que es el objetivo final del juego, si él muere, se derroca el imperio zombie y ganan los humanos. 
+
 ### Título del nivel : 
+
+* Subnivel1: 
+* Subnivel2: 
 
 ### Encuentro : 
 
+Al primer subnivel se accede con el simple hecho de comenzar el juego.
+El segundo subnivel se accede cuando se atraviesa por todo el subnivel1 sin morir.
+
 ### Descripción : 
+
+* ** Subnivel1: **
+        En este subnivel aparecen todos los tipos de zombies que existen en el juego, algunos de ellos son buenos y te ayudan a lograr tu objetivo, otros son malos y te lanzan objetos y cosas, y hacen todo lo posible para que no sobrevivas a este subnivel. 
+Existen diferentes plataformas en las que puede saltar el jugador.
+
+* ** Subnivel2: **
+        En este subnivel existe un solo enemigo, el BOSS. 
+        El BOSS es el lider de los zombies y es el más fuerte y malvado, tiene diferentes métodos de ataque y es casi imposible acabar con él.
 
 ### Objetivos : 
 
+El juego se gana si el jugador logra vencer al BOSS.
+
 ### Progreso : 
+
+La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, por el cambio de sonido, y porque aparece un único enemigo.
 
 ### Enemigos : 
 
+    * Zombie1: 
+        Este zombie tiene la característica de...............
+        Ataca de la siguiente manera..........
+
+    * Zombie2: 
+        Este zombie tiene la característica de...............
+
+    * Zombie3: 
+        Este zombie tiene la característica de...............
+
+    * Zombie4: 
+        Este zombie tiene la característica de...............
+
+    * Zombie5: 
+        Este zombie tiene la característica de...............
+        Este zombie ayuda al jugador de la siguiente manera........
+
 ### Items : 
 
-### Personajes : 
+**----------ACÁ SE PONEN TODOS LOS OBJETOS QUE EL JUGADOR Y LOS ENEMIGOS PUEDEN USAR, COMO POR EJEMPLO LO QUE SE LANZAN, O LO QUE SE PUEDE COMER EL JUGADOR, Y ASÍ.--------------------*
+
 
 ### Música y efectos de sonido : 
 
+La música de fondo cambia según el subnivel en que se encuentre.
+
+Para el subnivel1, la música de fondo es la siguiente: [ver enlace]()
+
+Para el subnivel2, la múscia de fondo es la siguiente: [ver enlace]()
+
+Para los disparos, se utiliza el siguiente sonido: [ver enlace](https://github.com/jdiegoh3/zombiesgame_pygame2d/blob/master/sources/sounds/shot.wav)
+
+** -----------------DEFINIR SONIDOS------------------------ **
+
 ### Referencias de BGM y SFX : 
 
+Los sonidos se descargaron de la página [OpenGameArt](http://opengameart.org/)
 
 ## Progreso del juego
 
+Subnivel1  ---> Subnivel2
+
+Esta es la única dirección en la que se puede acceder al subnivel2.
 
 ## Personajes
 
@@ -261,6 +319,7 @@ Estas interfaces sirven de intermediarios para la interacción con los usuarios.
 
 ## Códigos secretos
 
+No se tendrán en cuenta códigos secretos para la versión de este juego.
 
 ## Música y sonidos
 
@@ -270,11 +329,36 @@ Estas interfaces sirven de intermediarios para la interacción con los usuarios.
 
 ## Miembros del equipo
 
+* Carolina Jiménez Gómez.
+
+      Estudiante de ingeniería en sistemas y computación.
+
+      Role: diseño y desarrollo del juego.
+
+      Contacto: krito_j_g@utp.edu.co
+
+      Github: https://github.com/carolinajimenez26
+
+* Juan Diego Hoyos.
+
+      Estudiante de ingeniería en sistemas y computación.
+
+      Role: diseño y desarrollo del juego.
+
+      Contacto: juandiegoh@utp.edu.co
+
+      Github: https://github.com/jdiegoh3
 
 ## Detalles de producción
 
 ### Fecha de inicio : 
 
+Mayo 09 del 2016
+
 ### Fecha de terminación : 
 
+Entre 01 y 10 de Junio del 2016.
+
 ### Presupuesto : 
+
+0 pesos.
