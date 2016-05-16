@@ -17,7 +17,7 @@ Carolina Jiménez Gómez, Juan Diego Hoyos
 
 ### Género : 
 
-Plataforma, aventura, disparos.
+Plataforma, aventura, disparos, lucha.
 
 ### Plataforma : 
 
@@ -29,26 +29,23 @@ v2.0, este juego es una actualización de [**zombies_pygame**](https://github.co
 
 ### Sinopsis de jugabilidad y contenido : 
 
-** Place of dead ** es un juego de plataforma, aventura y disparos, donde el objetivo es atravesar un mundo con diferentes obstáculos, zombies que disparan y persiguen al jugador principal.
+** Place of dead ** es un juego de plataforma, aventura y disparos, donde el objetivo es atravesar un lugar con diferentes obstáculos, zombies con diversas difucultades y caracteristicas que pueden ser disparar e intentar comerse al jugador principal.
 A medida que se avanza en el juego, aparecen diferentes modificadores, como objetos que el jugador pueda adquirir para incrementar la velocidad, detener el tiempo, incrementar la vida, aumento de puntaje y escudo protector.
 El objetivo es acabar con el BOSS, para esto, se debe atravesar por todo el nivel sin morir, matando o esquivando los diferentes tipos de zombies. 
 
 ** Historia del juego: **
-Los zombies han consolidado un imperio, en el que los humanos no pueden existir, por esta razón, **----Nombre del jugador-----* ha decidido luchar por la humanidad, pero la única forma de que se derroque este imperio es acabar con *-----Nombre del BOSS-------* que es el lider de esta ideología. Sin embargo, *---Nombre del jugador---* sabe que los humanos y los zombies pueden coexistir, regidos por ciertas normas para tener una buena comunidad. 
-Existen zombies que no siguen la ideología de *----Nombre del BOSS----*, y estos zombies no atacan a *-----Nombre del jugadoe----*, por lo contrario, lo ayudan en su trayecto para llegar al BOSS.
-¿Podrás ayudar a *----Nombre del jugador----* a crear un mundo donde puedan vivir en paz ambas criaturas? 
+Lord Evil ha conformado un imperio malvado a su beneficio aprovechandose de la apocalipsis zombie y de sus poderes telequinéticos para controlar a los zombies. Redujo las demas razas a cenizas, solo los magos con la capacidad de resistir ante el crecimiento de este imperio se han defendido y estuvieron intentando restablecer el orden.Lord Evil al enterarse dispuso todo su ejercito contra los magos y masacro a todo el que vio; creyó haber terminado con toda la raza de los magos pero uno llamado Maximus escapó y ahora va en busca de venganza. ¿ Podrá Maximus vengar a su raza ?
 
 ### Categoría : 
 
-Existen muchos juegos de zombies, por ejemplo [Plants VS Zombies](http://www.juegosdeplantsvszombies.biz/), donde se debe cuidar de las plantas sin dejar que los zombies te alcancen y te coman. Nuestro juego difiere de este, inicialmente por ser plataforma, también el objetivo del juego cambia; pueden ser similares en el hecho de que existen diferentes tipos de zombies, cada uno con una "personalidad" diferente, donde cada tipo de zombie ataca a su modo.
+Existen muchos juegos de zombies, por ejemplo [Plants VS Zombies](http://www.popcap.com/es/plants-vs-zombies-2), donde se debe cuidar de la casa , para ello se emplean plantas con diferentes poderes y caracteristicas. Nuestro juego difiere de este, inicialmente por ser plataforma, también el objetivo del juego cambia; pueden ser similares en el hecho de que existen diferentes tipos de zombies, cada uno con una "personalidad" diferente, donde cada tipo de zombie ataca a su modo.
 
-Se puede comparar también nuestro juego con el famoso [Super Mario Bros](https://es.wikipedia.org/wiki/Super_Mario_Bros.), por el hecho de que es uno de los juegos más conocidos de plataforma, y es casi imposible no sacar fragmentos de él, como la forma en que se mueve dentro del mundo, **ETC**
+Se puede comparar también nuestro juego con el famoso [Call of Duty: Black Ops 3](https://www.callofduty.com/es/blackops3), por ser un juego de disparos y contener una seccion de él en la que se proyecta hacia los zombies , en la cual pusee 3 historias diferentes , siendo un juego militar e intentando seguir esta modalidad todas las historias tratan sobre defender ciudades o exterminarlos ; en nuestro juego se busca algo mas ficticio y mas vengativo respecto a la historia del mago con su raza exterminada.
 
-**---------------Poner otro ejemplo y compararlo----------------**
 
 ### Mecánica : 
 
-El jugador se mueve con los botones que configure a la hora de jugar, para lograr sus objetivos, el jugador tiene diferentes ayudas que va adquiriendo a medida que va avanzando en el juego, además de que puede disparar (con un límite de balas), saltar y moverse en todas las direcciones.
+El jugador se mueve con los botones que configure a la hora de jugar por defecto W arriba, S abajo, A izquierda, D derecha; para lograr sus objetivos, el jugador tiene diferentes ayudas que va adquiriendo a medida que va avanzando en el juego, además de que puede disparar (con un límite de energia), saltar y moverse en todas las direcciones.
 
 ### Tecnología : 
 
@@ -73,14 +70,14 @@ Para la producción del juego se utiliza:
 
 El juego va dirigido para toda clase de personas, niños, adolescentes, adultos; jugadores casuales.
 
-## Historial de versiones
-
+## Historial de versiones :
+ 
 Se lleva un control de las diferentes versiones del juego con git y github. Cada cambio en escencia se puede admirar en los diferentes commits.
 
 
 ## Visión general del juego 
 
-**Place of dead** es un juego que abarca los diferentes tipos de jugadores, es un juego en el que se debe estar muy activo **-----NO SÉ QUÉ PONER... ACÁ VA COMO EL POR QUÉ LAS PERSONAS DEBERÍAN JUGARLO... ADEMÁS DE PORQUE ES NUESTRO :V OKNO, AUXILIO ------------** 
+**Place of dead** es un juego que abarca los diferentes tipos de jugadores no se proyecta espesificamente a ningun publico en especial, por el contrario su historia y jugabilidad lo hacen atractivo a cualquier persona 
 
 ## Mecánica del juego
 
