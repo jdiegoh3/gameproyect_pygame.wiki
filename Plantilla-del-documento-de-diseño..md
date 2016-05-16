@@ -75,11 +75,11 @@ El juego va dirigido para toda clase de personas, niños, adolescentes, adultos;
 Se lleva un control de las diferentes versiones del juego con git y github. Cada cambio en escencia se puede admirar en los diferentes commits.
 
 
-## Visión general del juego 
+## Visión general del juego :
 
-**Place of dead** es un juego que abarca los diferentes tipos de jugadores no se proyecta espesificamente a ningun publico en especial, por el contrario su historia y jugabilidad lo hacen atractivo a cualquier persona 
+**Place of dead** es un juego que abarca los diferentes tipos de jugadores no se proyecta especificamente a ningun publico en especial, por el contrario su historia con diversos personaje y una jugabilidad razonable. 
 
-## Mecánica del juego
+## Mecánica del juego 
 
 ### Cámara :
 
@@ -91,7 +91,30 @@ Los periféricos que utiliza el jugador para el juego, son los generales del com
 
 ### Controles : 
 
-Los controles utilizados en el juego son las teclas que el usuario desee configurar, tiene 5 opcines: para el movimeinto a la izquierda, a la derecha, hacia arriba, hacia abajo y el botón con el que debe disparar.
+Los controles utilizados en el juego son las teclas que el usuario desee configurar, tiene 5 opcines: para el movimiento a la izquierda, a la derecha, hacia arriba, hacia abajo y el botón con el que debe disparar.
+
+Controles por defecto:
+
+    Movimientos:
+     
+      -W arriba
+     
+      -S abajo
+     
+      -A izquierda
+     
+      -D derecha
+    
+     Disparo:
+      
+       - Tecla Espacio
+
+     Menu de pausa:
+
+       - Tecla P
+
+
+
 
 ### Puntaje : 
 
