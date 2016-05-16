@@ -104,21 +104,81 @@ No se tendrá en cuenta almacenamiento de los niveles ni del jugador ni nada por
 
 ## Estados del juego
 
-Existen diferentes pantallas:
+Los estados del juego son:
+1. Pantalla principal.
+2. Pantalla de pausa.
+3. Historia del juego.
+4. Juego.
+5. Gameover.
+6. Winner.
 
-    * Pantalla de inicio: 
-          En esta pantalla se dispone de 
+Se describen las diferentes pantallas a continuación
+
+    1. **Pantalla de inicio:** 
+          En esta pantalla se dispone de las configuraciones básicas del juego, se puede elegir los botones para  el juego. 
+          Se cuenta con un tutorial de cómo jugar, donde se describe los objetivos del juego. 
+          Existe un botón "Jugar", que envía al jugador directo al campo de juego.
+          Existe un botón "Salir", que termina la ejecución del proceso y cierra todas las ventanas.
+
+    2. **Pantalla de pausa:**
+        Esta pantalla se ejecuta en cualquier momento en el que se está jugando, está configurado con la tecla "Enter".
+        Cuando se acceda a esta pantalla, el jugador podrá cambiar la configuración de teclas con las que está jugando, volver al menú principal, o continuar.
+
+    3. **Historia del juego:**
+        En este estado, se muestra una pequeña historia del juego, para que el jugador comprenda mejor cuál es su objetivo y el por qué.
+
+    4. **Juego:**
+        Donde el jugador puede jugar.
+
+    5. **Gameover:**
+        Esta pantalla se activa si el jugador pierde toda su vida.
+
+    6. **Winner:**
+        Esta pantalla se activa si el jugador cumple con los objetivos del juego.
 
 ## Interfaces
 
 ### Nombre de la pantalla : 
 
+El nombre de todas las pantallas tendrán el siguiente estilo: 
+
+    Place of Dead - Menu principal  
+    Place of Dead - Menu pausa
+    Place of Dead (Este así solo para cuando esté jugando)
+
 ### Descripción de la pantalla : 
+
+Estas interfaces sirven de intermediarios para la interacción con los usuarios.
 
 ### Estados del juego : 
 
+    * La pantalla principal puede ser alcanzada por el usuario en el primer momento en que ejecute el juego, o desde el menú de pausa, o cuando gane o pierda, se vuelve al menú principal.
+    
+    * El alcance de las otras pantallas se describieron anteriormente en **Estados del juego**
+
 ### Imágen : 
 
+** Menú principal y Menú de pausa: 
+   Puede tener una imagen de este estilo:
+   ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+
+** Juego:
+
+  La pantalla del juego puede ser de esta forma:
+
+  ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
+  
+** Pantalla de Gameover:
+
+   Puede tener el siguiente estilo:
+
+   ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
+
+** Pantalla de Winner:
+
+   Puede tener el siguiente estilo:
+
+   ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
 
 ## Niveles
 
