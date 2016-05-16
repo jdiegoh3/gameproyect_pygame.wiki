@@ -1,5 +1,5 @@
 
-# Plantilla del documento de dieseño.
+# Plantilla del documento de diseño.
 
 Se pretende hacer una descripción de las características que contendrá el juego, como parte del desarrollo (planeación) de dicho software.
 
