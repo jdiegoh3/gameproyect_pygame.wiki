@@ -13,7 +13,7 @@ Place of dead.
 
 ### Estudio/Diseñadores : 
 
-Carolina Jiménez Gómez, Juan Diego Hoyos
+Carolina Jiménez Gómez, Juan Diego Hoyos Monroy
 
 ### Género : 
 
@@ -359,7 +359,7 @@ No se tendrán en cuenta códigos secretos para la versión de este juego.
 
       Github: https://github.com/carolinajimenez26
 
-* Juan Diego Hoyos.
+* Juan Diego Hoyos Monroy.
 
       Estudiante de ingeniería en sistemas y computación.
 
