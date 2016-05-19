@@ -107,18 +107,23 @@ Controles por defecto:
     
      Disparo:
       
-       - Tecla Espacio
+       - Tecla enter
 
      Menu de pausa:
 
        - Tecla P
+      
+     Saltar:
+ 
+       - Tecla espacio
+
 
 
 
 
 ### Puntaje : 
 
-El puntaje es un elemento que estará siempre presente en la pantalla del juego, éste incrementa cuando se matan los enemigos del juego o cuando se adquieren ciertos elementos como **---¿QUÉ ELEMENTO VAMOS A PONER PARA QUE INCREMENTE EL PUNTAJE?-----* . Cuando el puntaje llegue a cierto punto, se le obsequiará más vida al personaje.
+El puntaje es un elemento que estará siempre presente en la pantalla del juego, éste incrementa cuando se matan los enemigos del juego o cuando se adquieren ciertos elementos como municion, pavos de energia. Cuando el puntaje llegue a cierto punto, se le obsequiará más velocidad por cierto periodo de tiempo.
 No se tendrá un registro de los diferentes puntajes de los jugadores que hayan jugado en él.
 
 ### Guardar/Cargar : 
@@ -142,13 +147,14 @@ Se describen las diferentes pantallas a continuación
           Se cuenta con un tutorial de cómo jugar, donde se describe los objetivos del juego. 
           Existe un botón "Jugar", que envía al jugador directo al campo de juego.
           Existe un botón "Salir", que termina la ejecución del proceso y cierra todas las ventanas.
+          Existe un boton "Configuracion" que permite la configuracion de teclado
 
     2. ** Pantalla de pausa: **
-        Esta pantalla se ejecuta en cualquier momento en el que se está jugando, está configurado con la tecla "Enter".
+        Esta pantalla se ejecuta en cualquier momento en el que se está jugando, está configurado con la tecla "P".
         Cuando se acceda a esta pantalla, el jugador podrá cambiar la configuración de teclas con las que está jugando, volver al menú principal, o continuar.
 
     3. ** Historia del juego: **
-        En este estado, se muestra una pequeña historia del juego, para que el jugador comprenda mejor cuál es su objetivo y el por qué.
+        En esta pantalla se muestra al jugador una introduccion a la historia del juego y el por qué de las situaciones a las cuales se debe enfrentar.
 
     4. ** Juego: **
         Donde el jugador puede jugar.
@@ -182,38 +188,45 @@ Estas interfaces sirven de intermediarios para la interacción con los usuarios.
 ### Imágen : 
 
 * Menú principal y Menú de pausa: 
-   Puede tener una imagen de este estilo:
-   ![](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+                                                                          
+   El menu principal puede tener una imagen de este estilo:
 
+   [Video](https://www.youtube.com/watch?v=7Zm99J4ydGw)    
+                                                           
+   El menu pausa puede tener una imagen de este estilo:
+
+   [Imagen](http://www.wallpaperup.com/97146/Dead_Island_Zombies_Storm_Lightning_Machete_dark_horror.html)
+
+ 
 * Juego:
 
   La pantalla del juego puede ser de esta forma:
 
-  ![Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
+  [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
 
   
 * Pantalla de Gameover:
 
    Puede tener el siguiente estilo:
 
-   ![Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
+   [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
 
 
 * Pantalla de Winner:
 
    Puede tener el siguiente estilo:
 
-   ![Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+   [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
 
 
 ## Niveles
 
-Esta versión del juego contiene un solo nivel con dos subniveles, donde, el primer subnivel consiste en esquivar y matar todos los enemigos y obstáculos que se presenten; el segundo subnivel consiste en un encuentro a muerte con el Boss del juego, que es el objetivo final del juego, si él muere, se derroca el imperio zombie y ganan los humanos. 
+Esta versión del juego contiene un solo nivel con dos subniveles, donde, el primer subnivel consiste en esquivar y matar todos los enemigos y obstáculos que se presenten; el segundo subnivel consiste en superar pruebas mas dificiles y un encuentro a muerte con el Boss del juego, que es el objetivo final del juego, si él muere, se derroca el imperio zombie y retorna la paz al planeta. 
 
 ### Título del nivel : 
 
-* Subnivel1: 
-* Subnivel2: 
+* Subnivel1: Hunting rabbits
+* Subnivel2: Sake of revenge
 
 ### Encuentro : 
 
@@ -223,20 +236,19 @@ El segundo subnivel se accede cuando se atraviesa por todo el subnivel1 sin mori
 ### Descripción : 
 
 * ** Subnivel1: **
-        En este subnivel aparecen todos los tipos de zombies que existen en el juego, algunos de ellos son buenos y te ayudan a lograr tu objetivo, otros son malos y te lanzan objetos y cosas, y hacen todo lo posible para que no sobrevivas a este subnivel. 
+        En este subnivel aparecen zombies de diversas caracteristicas que hacen que la dificultad para pasar por algunos lugares se torne compleja.
 Existen diferentes plataformas en las que puede saltar el jugador.
 
 * ** Subnivel2: **
-        En este subnivel existe un solo enemigo, el BOSS. 
-        El BOSS es el lider de los zombies y es el más fuerte y malvado, tiene diferentes métodos de ataque y es casi imposible acabar con él.
+        En este subnivel aparecen secuaces con mayor velocidad, alcance y persistencia para evitar que su lider sea alcanzado por el mago, finalmente al derrotar a toda la fuerza, él lider se presenta y dan una lucha a muerte.
 
 ### Objetivos : 
 
-El juego se gana si el jugador logra vencer al BOSS.
+El juego se gana si el jugador logra vencer al lider enemigo.
 
 ### Progreso : 
 
-La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, por el cambio de sonido, y porque aparece un único enemigo.
+La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, por el cambio de sonido, y por el cambio de enemigos en relacion a sus caracteristicas (imagen, movimientos).
 
 ### Enemigos : 
 
