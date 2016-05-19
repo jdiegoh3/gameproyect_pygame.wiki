@@ -354,6 +354,13 @@ Esta es la única dirección en la que se puede acceder al subnivel2.
 
 ## Logros
 
+    *20 zombies asesesinados: Medalla Novicio
+    *50 zombies asesinados:   Medalla Mago  (Wisp protector)
+    *70 zombies asesinados:   Medalla Gran mago  (+20 puntos de combate)
+    *100 zombies asesinados:  Medalla Archimago (+200 puntos de combate, Wisp protector nivel 2)
+
+
+
 
 ## Códigos secretos
 
