@@ -253,9 +253,11 @@ La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, po
 ### Enemigos : 
 
     * Zombie1: 
-        Este zombie tiene la característica de...............
-        Ataca de la siguiente manera..........
-
+        Imagen: [Source](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+        Daño: Normal
+        Velocidad: Normal
+        Ataque Especial: Ninguno
+        
     * Zombie2: 
         Este zombie tiene la característica de...............
 
