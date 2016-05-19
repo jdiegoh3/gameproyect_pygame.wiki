@@ -273,6 +273,10 @@ La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, po
 
 ### Items : 
 
+    * Pavo:
+        Imagen: [Source](http://www.seriouseats.com/images/2016/04/20160424-video-game-food-cooked-food-courtesy-klei-entertainment.jpg)
+        Caracteristica: Otorga vida al jugador al ser tomado por él
+
 **----------ACÁ SE PONEN TODOS LOS OBJETOS QUE EL JUGADOR Y LOS ENEMIGOS PUEDEN USAR, COMO POR EJEMPLO LO QUE SE LANZAN, O LO QUE SE PUEDE COMER EL JUGADOR, Y ASÍ.--------------------*
 
 
