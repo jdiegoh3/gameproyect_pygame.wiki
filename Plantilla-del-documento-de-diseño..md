@@ -364,56 +364,29 @@ Esta es la única dirección en la que se puede acceder al subnivel2.
 ## Personajes
 
 1. Maximus
-**Descripción:** ____
-**Imágen:**____
 
-### Nombre del personaje : 
-
-### Descripción : 
-
-### Imagen : 
-
-### Concepto : 
-
-### Encuentro : 
-
-### Habilidades : 
-
-### Armas : 
-
-### Items : 
-
-### Personaje No-Jugable : 
+**Descripción:** __El redentor de los magos__
+**Imágen:** [Source](http://vignette4.wikia.nocookie.net/mario-fanon/images/9/9a/Jake_el_mago_sprites_RPG.png/revision/latest?cb=20131004020637&path-prefix=es)
+**Concepto:** __Protagonista del juego, quiere salvar a su raza__
+**Encuentro:** __Todo el juego__
+**Habilidades:** __Dispara bolas de energía__
 
 
 ## Enemigos
 
-### Nombre : 
+1. Lord Evil
 
-### Descripción : 
+**Descripción:** __El lider de los zombies__
+**Imágen:** [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+**Concepto:** __Enemigo principal__
+**Encuentro:** __Subnivel2__
+**Habilidades:** __Enojo, tacleada, bolas de energía__
 
-### Encuentro : 
-
-### Imágen : 
-
-### Habilidades : 
-
-### Armas : 
-
-### Items : 
-
-
-## Habilidades
-
-
-## Armas
-
-
-## Items
-
+Los otros enemigos fueron descritos en la sección "ENEMIGOS", junto con sus características y respectivas imágenes.
 
 ## Guión
 
+Unicamente los que cuentan la historia del juego.
 
 ## Logros
 
@@ -433,6 +406,7 @@ La música y los sonidos utilizados en el juego se describieron anteriormente en
 
 ## Imágenes de concepto
 
+Fueron descritas a lo largo de éste documento.
 
 ## Miembros del equipo
 
