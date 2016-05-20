@@ -29,12 +29,13 @@ v2.0, este juego es una actualización de [**zombies_pygame**](https://github.co
 
 ### Sinopsis de jugabilidad y contenido : 
 
-** Place of dead ** es un juego de plataforma, aventura y disparos, donde el objetivo es atravesar un lugar con diferentes obstáculos, zombies con diversas difucultades y caracteristicas que pueden ser disparar e intentar comerse al jugador principal.
+**Place of dead** es un juego de plataforma, aventura y disparos, donde el objetivo es atravesar un lugar con diferentes obstáculos, zombies con diversas difucultades y caracteristicas que pueden ser disparar e intentar comerse al jugador principal.
 A medida que se avanza en el juego, aparecen diferentes modificadores, como objetos que el jugador pueda adquirir para incrementar la velocidad, detener el tiempo, incrementar la vida, aumento de puntaje y escudo protector.
 El objetivo es acabar con el BOSS, para esto, se debe atravesar por todo el nivel sin morir, matando o esquivando los diferentes tipos de zombies. 
 
-** Historia del juego: **
-Lord Evil ha conformado un imperio malvado a su beneficio aprovechandose de la apocalipsis zombie y de sus poderes telequinéticos para controlar a los zombies. Redujo las demas razas a cenizas, solo los magos con la capacidad de resistir ante el crecimiento de este imperio se han defendido y estuvieron intentando restablecer el orden.Lord Evil al enterarse dispuso todo su ejercito contra los magos y masacro a todo el que vio; creyó haber terminado con toda la raza de los magos pero uno llamado Maximus escapó y ahora va en busca de venganza. ¿ Podrá Maximus vengar a su raza ?
+**Historia del juego:**
+Lord Evil ha conformado un imperio malvado a su beneficio aprovechandose de la apocalipsis zombie y de sus poderes telequinéticos para controlarlos. Redujo las demas razas a cenizas, solo los magos con la capacidad de resistir ante el crecimiento de este imperio se han defendido y han intentado restablecer el orden.Lord Evil, al enterarse, dispuso todo su ejercito contra los magos y masacró a todo aquel mago que se cruzara en su camino; creyó haber terminado con toda la raza de los magos pero uno llamado Maximus escapó y ahora va en busca de venganza. 
+¿ Podrá Maximus vengar a su raza ?
 
 ### Categoría : 
 
@@ -51,19 +52,19 @@ El jugador se mueve con los botones que configure a la hora de jugar por defecto
 
 Para la producción del juego se utiliza:
 
-    * Computador
+* Computador
 
-    * Manejador de versiones (git)
+* Manejador de versiones (git)
 
-    * Plataforma de desarrollo colaborativo [github](https://github.com/)
+* Plataforma de desarrollo colaborativo [github](https://github.com/)
 
-    * Para modificar las imágenes: [Gimp](https://www.gimp.org/),[Pinta](https://pinta-project.com/pintaproject/pinta/), entre otros.
+* Para modificar las imágenes: [Gimp](https://www.gimp.org/),[Pinta](https://pinta-project.com/pintaproject/pinta/), entre otros.
 
-    * Se utiliza el buscador [Google](www.google.com) para todo tipo de consultas.
+* Se utiliza el buscador [Google](www.google.com) para todo tipo de consultas.
 
-    * Para la descarga de sonidos: [OpenGameArt](http://opengameart.org/)
+* Para la descarga de sonidos: [OpenGameArt](http://opengameart.org/)
 
-    * El lenguaje de programación utilizado es [Python](https://www.python.org/) con la librería [Pygame](http://www.pygame.org/hifi.html)
+* El lenguaje de programación utilizado es [Python](https://www.python.org/) con la librería [Pygame](http://www.pygame.org/hifi.html)
 
  
 ### Público : 
@@ -95,30 +96,27 @@ Los controles utilizados en el juego son las teclas que el usuario desee configu
 
 Controles por defecto:
 
-    Movimientos:
+**Movimientos:**
      
-      -W arriba
+-W arriba
      
-      -S abajo
+-S abajo
      
-      -A izquierda
+-A izquierda
      
-      -D derecha
+-D derecha
     
-     Disparo:
+**Disparo:**
       
-       - Tecla enter
+-Tecla enter
 
-     Menu de pausa:
+*Menu de pausa:**
 
-       - Tecla P
+ -Tecla P
       
-     Saltar:
+**Saltar:**
  
-       - Tecla espacio
-
-
-
+- Tecla espacio
 
 
 ### Puntaje : 
@@ -142,28 +140,33 @@ Los estados del juego son:
 
 Se describen las diferentes pantallas a continuación
 
-    1. ** Pantalla de inicio: ** 
-          En esta pantalla se dispone de las configuraciones básicas del juego, se puede elegir los botones para  el juego. 
-          Se cuenta con un tutorial de cómo jugar, donde se describe los objetivos del juego. 
-          Existe un botón "Jugar", que envía al jugador directo al campo de juego.
-          Existe un botón "Salir", que termina la ejecución del proceso y cierra todas las ventanas.
-          Existe un boton "Configuracion" que permite la configuracion de teclado
+1. **Pantalla de inicio:** 
+En esta pantalla se dispone de las configuraciones básicas del juego, se puede elegir los botones para  el juego. 
+Se cuenta con un tutorial de cómo jugar, donde se describe los objetivos del juego. 
+Existe un botón "Jugar", que envía al jugador directo al campo de juego.
+Existe un botón "Salir", que termina la ejecución del proceso y cierra todas las ventanas.
+Existe un boton "Configuracion" que permite la configuracion de teclado
 
-    2. ** Pantalla de pausa: **
-        Esta pantalla se ejecuta en cualquier momento en el que se está jugando, está configurado con la tecla "P".
-        Cuando se acceda a esta pantalla, el jugador podrá cambiar la configuración de teclas con las que está jugando, volver al menú principal, o continuar.
+2. **Pantalla de pausa:**
+        
+Esta pantalla se ejecuta en cualquier momento en el que se está jugando, está configurado con la tecla "P".
+Cuando se acceda a esta pantalla, el jugador podrá cambiar la configuración de teclas con las que está jugando, volver al menú principal, o continuar.
 
-    3. ** Historia del juego: **
-        En esta pantalla se muestra al jugador una introduccion a la historia del juego y el por qué de las situaciones a las cuales se debe enfrentar.
+3. **Historia del juego:**
 
-    4. ** Juego: **
-        Donde el jugador puede jugar.
+En esta pantalla se muestra al jugador una introduccion a la historia del juego y el por qué de las situaciones a las cuales se debe enfrentar.
 
-    5. ** Gameover: **
-        Esta pantalla se activa si el jugador pierde toda su vida.
+4. **Juego:**
+        
+Donde el jugador puede jugar.
 
-    6. ** Winner: **
-        Esta pantalla se activa si el jugador cumple con los objetivos del juego.
+5. **Gameover:**
+        
+Esta pantalla se activa si el jugador pierde toda su vida.
+
+6. **Winner:**
+        
+Esta pantalla se activa si el jugador cumple con los objetivos del juego.
 
 ## Interfaces
 
@@ -171,9 +174,9 @@ Se describen las diferentes pantallas a continuación
 
 El nombre de todas las pantallas tendrán el siguiente estilo: 
 
-    Place of Dead - Menu principal  
-    Place of Dead - Menu pausa
-    Place of Dead (Este así solo para cuando esté jugando)
+Place of Dead - Menu principal  
+Place of Dead - Menu pausa
+Place of Dead (Este así solo para cuando esté jugando)
 
 ### Descripción de la pantalla : 
 
@@ -181,42 +184,42 @@ Estas interfaces sirven de intermediarios para la interacción con los usuarios.
 
 ### Estados del juego : 
 
-    * La pantalla principal puede ser alcanzada por el usuario en el primer momento en que ejecute el juego, o desde el menú de pausa, o cuando gane o pierda, se vuelve al menú principal.
+*La pantalla principal puede ser alcanzada por el usuario en el primer momento en que ejecute el juego, o desde el menú de pausa, o cuando gane o pierda, se vuelve al menú principal.
     
-    * El alcance de las otras pantallas se describieron anteriormente en **Estados del juego**
+*El alcance de las otras pantallas se describieron anteriormente en **Estados del juego**
 
 ### Imágen : 
 
-* Menú principal y Menú de pausa: 
+*Menú principal y Menú de pausa: 
                                                                           
-   El menu principal puede tener una imagen de este estilo:
+El menu principal puede tener una imagen de este estilo:
 
-   [Video](https://www.youtube.com/watch?v=7Zm99J4ydGw)    
+[Video](https://www.youtube.com/watch?v=7Zm99J4ydGw)    
                                                            
-   El menu pausa puede tener una imagen de este estilo:
+El menu pausa puede tener una imagen de este estilo:
 
-   [Imagen](http://www.wallpaperup.com/97146/Dead_Island_Zombies_Storm_Lightning_Machete_dark_horror.html)
+[Imagen](http://www.wallpaperup.com/97146/Dead_Island_Zombies_Storm_Lightning_Machete_dark_horror.html)
 
  
-* Juego:
+*Juego:
 
-  La pantalla del juego puede ser de esta forma:
+La pantalla del juego puede ser de esta forma:
 
-  [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
+[Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
 
   
-* Pantalla de Gameover:
+*Pantalla de Gameover:
 
-   Puede tener el siguiente estilo:
+Puede tener el siguiente estilo:
 
-   [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
+[Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
 
 
-* Pantalla de Winner:
+*Pantalla de Winner:
 
-   Puede tener el siguiente estilo:
+Puede tener el siguiente estilo:
 
-   [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+[Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
 
 
 ## Niveles
@@ -225,8 +228,8 @@ Esta versión del juego contiene un solo nivel con dos subniveles, donde, el pri
 
 ### Título del nivel : 
 
-* Subnivel1: Hunting rabbits
-* Subnivel2: Sake of revenge
+*Subnivel1: Hunting rabbits
+*Subnivel2: Sake of revenge
 
 ### Encuentro : 
 
@@ -235,12 +238,14 @@ El segundo subnivel se accede cuando se atraviesa por todo el subnivel1 sin mori
 
 ### Descripción : 
 
-* ** Subnivel1: **
-        En este subnivel aparecen zombies de diversas caracteristicas que hacen que la dificultad para pasar por algunos lugares se torne compleja.
+* **Subnivel1:**
+        
+En este subnivel aparecen zombies de diversas caracteristicas que hacen que la dificultad para pasar por algunos lugares se torne compleja.
 Existen diferentes plataformas en las que puede saltar el jugador.
 
-* ** Subnivel2: **
-        En este subnivel aparecen secuaces con mayor velocidad, alcance y persistencia para evitar que su lider sea alcanzado por el mago, finalmente al derrotar a toda la fuerza, él lider se presenta y dan una lucha a muerte.
+* **Subnivel2:**
+       
+En este subnivel aparecen secuaces con mayor velocidad, alcance y persistencia para evitar que su lider sea alcanzado por el mago, finalmente al derrotar a toda la fuerza, él lider se presenta y dan una lucha a muerte.
 
 ### Objetivos : 
 
@@ -252,29 +257,36 @@ La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, po
 
 ### Enemigos : 
 
-    * Zombie1: 
-        Imagen: [Source](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
-        Daño: _Normal_
-        Velocidad: _Normal_
-        Ataque Especial: _Ninguno_
+* Zombie1: 
+
+Imagen: [Source](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
+
+**Daño:** _Normal_
+**Velocidad:** _Normal_
+**Ataque Especial:** _Ninguno_
         
-    * Zombie2: 
-        Este zombie tiene la característica de...............
+* Zombie2: 
+  
+Este zombie tiene la característica de...............
 
-    * Zombie3: 
-        Este zombie tiene la característica de...............
+* Zombie3: 
 
-    * Zombie4: 
-        Este zombie tiene la característica de...............
+Este zombie tiene la característica de...............
 
-    * Zombie5: 
-        Este zombie tiene la característica de...............
-        Este zombie ayuda al jugador de la siguiente manera........
+* Zombie4: 
+
+Este zombie tiene la característica de...............
+
+* Zombie5: 
+
+Este zombie tiene la característica de...............
+Este zombie ayuda al jugador de la siguiente manera........
 
 ### Items : 
 
-    * Pavo:
-        Imagen: [Source](http://www.seriouseats.com/images/2016/04/20160424-video-game-food-cooked-food-courtesy-klei-entertainment.jpg)
+* Pavo:
+
+Imagen: [Source](http://www.seriouseats.com/images/2016/04/20160424-video-game-food-cooked-food-courtesy-klei-entertainment.jpg)
         Caracteristica: Otorga vida al jugador al ser tomado por él
 
 **----------ACÁ SE PONEN TODOS LOS OBJETOS QUE EL JUGADOR Y LOS ENEMIGOS PUEDEN USAR, COMO POR EJEMPLO LO QUE SE LANZAN, O LO QUE SE PUEDE COMER EL JUGADOR, Y ASÍ.--------------------*
@@ -354,10 +366,10 @@ Esta es la única dirección en la que se puede acceder al subnivel2.
 
 ## Logros
 
-    *20 zombies asesesinados: Medalla Novicio
-    *50 zombies asesinados:   Medalla Mago  (Wisp protector)
-    *70 zombies asesinados:   Medalla Gran mago  (+20 puntos de combate)
-    *100 zombies asesinados:  Medalla Archimago (+200 puntos de combate, Wisp protector nivel 2)
+*20 zombies asesesinados: Medalla Novicio
+*50 zombies asesinados:   Medalla Mago  (Wisp protector)
+*70 zombies asesinados:   Medalla Gran mago  (+20 puntos de combate)
+*100 zombies asesinados:  Medalla Archimago (+200 puntos de combate, Wisp protector nivel 2)
 
 
 
