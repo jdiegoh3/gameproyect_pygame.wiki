@@ -5,3 +5,5 @@ Contenidos:
 
 * Ficha tecnica del videojuego 
 
+> Plantilla del documento de diseño
+
