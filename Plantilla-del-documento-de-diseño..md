@@ -262,42 +262,62 @@ La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, po
 * Zombie1: 
 
 **Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+
 **Daño:** _Normal_
+
 **Vida:** _100_
+
 **Velocidad:** _Normal_
+
 **Ataque Especial:** _Ninguno_
 
         
 * Zombie2: 
 
 **Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+
 **Daño:** _Normal_
+
 **Vida:** _80_
+
 **Velocidad:** _Rápido_
+
 **Ataque Especial:** _Tacleada_
 
 * Zombie3: 
 
 **Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+
 **Daño:** _Muy alto_
+
 **Vida:** _150_
+
 **Velocidad:** _Lento_
+
 **Ataque Especial:** _Super nova_
 
 * Zombie4: 
 
 **Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+
 **Daño:** _Bajo_
+
 **Vida:** _100_
+
 **Velocidad:** _Normal_
+
 **Ataque Especial:** _Lanza ratas_
 
 * Zombie5: 
 
 **Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+
 **Daño:** _Muy alto_
+
 **Vida:** _200_
+
 **Velocidad:** _Normal_
+
 **Ataque Especial:** _Ninguno_
 
 
@@ -366,9 +386,13 @@ Esta es la única dirección en la que se puede acceder al subnivel2.
 1. Maximus
 
 **Descripción:** __El redentor de los magos__
+
 **Imágen:** [Source](http://vignette4.wikia.nocookie.net/mario-fanon/images/9/9a/Jake_el_mago_sprites_RPG.png/revision/latest?cb=20131004020637&path-prefix=es)
+
 **Concepto:** __Protagonista del juego, quiere salvar a su raza__
+
 **Encuentro:** __Todo el juego__
+
 **Habilidades:** __Dispara bolas de energía__
 
 
@@ -377,9 +401,13 @@ Esta es la única dirección en la que se puede acceder al subnivel2.
 1. Lord Evil
 
 **Descripción:** __El lider de los zombies__
+
 **Imágen:** [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+
 **Concepto:** __Enemigo principal__
+
 **Encuentro:** __Subnivel2__
+
 **Habilidades:** __Enojo, tacleada, bolas de energía__
 
 Los otros enemigos fueron descritos en la sección "ENEMIGOS", junto con sus características y respectivas imágenes.
