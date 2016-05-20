@@ -1,5 +1,4 @@
-Welcome to the gameproyect_pygame wiki!
-
+Bienvenido a la wiki del proyecto , te damos la bienvenida.
 
 Contenidos:
 
