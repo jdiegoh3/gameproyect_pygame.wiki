@@ -116,7 +116,7 @@ Controles por defecto:
       
 **Saltar:**
  
-- Tecla espacio
+-Tecla espacio
 
 
 ### Puntaje : 
@@ -184,38 +184,40 @@ Estas interfaces sirven de intermediarios para la interacción con los usuarios.
 
 ### Estados del juego : 
 
-*La pantalla principal puede ser alcanzada por el usuario en el primer momento en que ejecute el juego, o desde el menú de pausa, o cuando gane o pierda, se vuelve al menú principal.
+* La pantalla principal puede ser alcanzada por el usuario en el primer momento en que ejecute el juego, o desde el menú de pausa, o cuando gane o pierda, se vuelve al menú principal.
     
-*El alcance de las otras pantallas se describieron anteriormente en **Estados del juego**
+* El alcance de las otras pantallas se describieron anteriormente en **Estados del juego**
 
 ### Imágen : 
 
-*Menú principal y Menú de pausa: 
+* Menú principal:
                                                                           
 El menu principal puede tener una imagen de este estilo:
 
 [Video](https://www.youtube.com/watch?v=7Zm99J4ydGw)    
-                                                           
+            
+* Menú de Pausa:     
+                                          
 El menu pausa puede tener una imagen de este estilo:
 
 [Imagen](http://www.wallpaperup.com/97146/Dead_Island_Zombies_Storm_Lightning_Machete_dark_horror.html)
 
  
-*Juego:
+* Juego:
 
 La pantalla del juego puede ser de esta forma:
 
 [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=zombies+game+plataforma&imgrc=zwCQzMilVNfCvM%3A)
 
   
-*Pantalla de Gameover:
+* Pantalla de Gameover:
 
 Puede tener el siguiente estilo:
 
 [Ver enlace](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=game+over+zombies&imgrc=1XThDqmNBdSZIM%3A)
 
 
-*Pantalla de Winner:
+* Pantalla de Winner:
 
 Puede tener el siguiente estilo:
 
@@ -228,8 +230,8 @@ Esta versión del juego contiene un solo nivel con dos subniveles, donde, el pri
 
 ### Título del nivel : 
 
-*Subnivel1: Hunting rabbits
-*Subnivel2: Sake of revenge
+* Subnivel1: Hunting rabbits
+* Subnivel2: Sake of revenge
 
 ### Encuentro : 
 
@@ -259,50 +261,95 @@ La transición del subnivel1 al subnivel2 se nota por el cambio de escenario, po
 
 * Zombie1: 
 
-Imagen: [Source](https://www.google.com/search?q=batman+vs+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiYgPG2s93MAhXFth4KHa8NCt8Q_AUICCgC&biw=1366&bih=623#tbm=isch&q=winner++zombies&imgrc=UVv2VbOtT8BaYM%3A)
-
+**Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
 **Daño:** _Normal_
+**Vida:** _100_
 **Velocidad:** _Normal_
 **Ataque Especial:** _Ninguno_
+
         
 * Zombie2: 
-  
-Este zombie tiene la característica de...............
+
+**Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+**Daño:** _Normal_
+**Vida:** _80_
+**Velocidad:** _Rápido_
+**Ataque Especial:** _Tacleada_
 
 * Zombie3: 
 
-Este zombie tiene la característica de...............
+**Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+**Daño:** _Muy alto_
+**Vida:** _150_
+**Velocidad:** _Lento_
+**Ataque Especial:** _Super nova_
 
 * Zombie4: 
 
-Este zombie tiene la característica de...............
+**Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+**Daño:** _Bajo_
+**Vida:** _100_
+**Velocidad:** _Normal_
+**Ataque Especial:** _Lanza ratas_
 
 * Zombie5: 
 
-Este zombie tiene la característica de...............
-Este zombie ayuda al jugador de la siguiente manera........
+**Imágen**: [Source](http://www.rpgmakercentral.com/topic/1940-kazzadors-sprites/)
+**Daño:** _Muy alto_
+**Vida:** _200_
+**Velocidad:** _Normal_
+**Ataque Especial:** _Ninguno_
+
 
 ### Items : 
 
-* Pavo:
+* Pavo(Salud):
 
 Imagen: [Source](http://www.seriouseats.com/images/2016/04/20160424-video-game-food-cooked-food-courtesy-klei-entertainment.jpg)
-        Caracteristica: Otorga vida al jugador al ser tomado por él
 
-**----------ACÁ SE PONEN TODOS LOS OBJETOS QUE EL JUGADOR Y LOS ENEMIGOS PUEDEN USAR, COMO POR EJEMPLO LO QUE SE LANZAN, O LO QUE SE PUEDE COMER EL JUGADOR, Y ASÍ.--------------------*
+Característica: Otorga vida al jugador al ser tomado por él
 
+* Energía(Munición):
+
+Imagen: [Source](http://es.ristar-the-shooting-star.wikia.com/wiki/Personajes_Jefes?file=Planet_Flora_Sprite.png)
+
+Característica: Otorga cierta cantidad de municiones al jugador.
+
+* Zapatos(Velocidad):
+
+Imágen: [Source](https://www.google.com/search?q=shoes+sprites&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiS4Zqt0efMAhVG9x4KHQqZBj8Q_AUIBygB#imgdii=MR1CRrG-XGOfhM%3A%3BMR1CRrG-XGOfhM%3A%3BgLtiytd5IeUV7M%3A&imgrc=MR1CRrG-XGOfhM%3A)
+
+Característica: Otorga cierta velocidad al jugador.
+
+* Wisp(Mascota protectora):
+
+Imágen: [Source](http://www.spriters-resource.com/psp/lunarsilverstarharmony/sheet/58141/)
+
+Característica: Mascota que acompaña al mago, protegiéndolo y ayudándolo a alcanzar sus objetivos.
+
+* Reloj de Arena(Tiempo):
+
+Imágen: [Source](https://www.google.com/search?q=sprites+zombies&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjxgvrXzOfMAhXCbR4KHQxOBiAQ_AUIBygB&biw=1366&bih=623#tbm=isch&q=sprites+sand+clock&imgrc=YM-qb7tMHFZsuM%3A)
+
+Característica: Detiene el tiempo del juego durante unos instantes.
 
 ### Música y efectos de sonido : 
 
 La música de fondo cambia según el subnivel en que se encuentre.
 
-Para el subnivel1, la música de fondo es la siguiente: [ver enlace]()
+Para el subnivel1, la música de fondo es la siguiente: [ver enlace](http://opengameart.org/content/mystical-enigmatic-background-music)
 
 Para el subnivel2, la múscia de fondo es la siguiente: [ver enlace]()
 
+Para el menú de pausa: [ver enlace](http://opengameart.org/content/menu-song-time-to-think)
+
+Para el menú principal: [ver enlace](ttp://opengameart.org/content/dream-raid-cinematic-action-soundtrack)
+
 Para los disparos, se utiliza el siguiente sonido: [ver enlace](https://github.com/jdiegoh3/zombiesgame_pygame2d/blob/master/sources/sounds/shot.wav)
 
-** -----------------DEFINIR SONIDOS------------------------ **
+Para Gameover: [ver enlace](http://opengameart.org/content/death-is-just-another-path)
+
+Para Winner: [ver enlace](http://opengameart.org/content/desperation-sets-in)
 
 ### Referencias de BGM y SFX : 
 
@@ -315,6 +362,10 @@ Subnivel1  ---> Subnivel2
 Esta es la única dirección en la que se puede acceder al subnivel2.
 
 ## Personajes
+
+1. Maximus
+**Descripción:** ____
+**Imágen:**____
 
 ### Nombre del personaje : 
 
@@ -366,12 +417,10 @@ Esta es la única dirección en la que se puede acceder al subnivel2.
 
 ## Logros
 
-*20 zombies asesesinados: Medalla Novicio
-*50 zombies asesinados:   Medalla Mago  (Wisp protector)
-*70 zombies asesinados:   Medalla Gran mago  (+20 puntos de combate)
-*100 zombies asesinados:  Medalla Archimago (+200 puntos de combate, Wisp protector nivel 2)
-
-
+* 20 zombies asesesinados: Medalla Novicio
+* 50 zombies asesinados:   Medalla Mago  (Wisp protector)
+* 70 zombies asesinados:   Medalla Gran mago  (+20 puntos de combate)
+* 100 zombies asesinados:  Medalla Archimago (+200 puntos de combate, Wisp protector nivel 2)
 
 
 ## Códigos secretos
@@ -380,6 +429,7 @@ No se tendrán en cuenta códigos secretos para la versión de este juego.
 
 ## Música y sonidos
 
+La música y los sonidos utilizados en el juego se describieron anteriormente en "Música y efectos de sonido".
 
 ## Imágenes de concepto
 
