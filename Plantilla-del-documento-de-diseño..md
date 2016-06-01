@@ -363,7 +363,7 @@ Para el subnivel2, la múscia de fondo es la siguiente: [ver enlace]()
 
 Para el menú de pausa: [ver enlace](http://opengameart.org/content/menu-song-time-to-think)
 
-Para el menú principal: [ver enlace](ttp://opengameart.org/content/dream-raid-cinematic-action-soundtrack)
+Para el menú principal: [ver enlace](http://opengameart.org/content/dream-raid-cinematic-action-soundtrack)
 
 Para los disparos, se utiliza el siguiente sonido: [ver enlace](https://github.com/jdiegoh3/zombiesgame_pygame2d/blob/master/sources/sounds/shot.wav)
 
